@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-071428-EC12-IntervalEdgeColoringSpanAtOddMultiplesOfThreeWithCliqueBoundSix",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive odd integer $g$, determine $M_6(3g)$, the largest span of an interval edge coloring over all finite simple graphs on exactly $3g$ vertices with at least one edge and no clique of seven vertices. Prove the formula\n\n$$M_6(3g)=5g-3.$$\n\nGive an attaining coloring at each such order and prove the upper bound for every admissible graph and coloring.",
+          "title": "Maximum interval edge-coloring span at odd multiples of three with clique number at most six",
+          "value": "The formula determines how long an interval edge coloring can be when the clique number is at most six and the graph order is an odd multiple of three. An attaining coloring shows that the clique-restricted upper bound is sharp at each such order."
+        },
+        "zh": {
+          "statement": "对每个正奇整数 $g$，求 $M_6(3g)$。它是恰有 $3g$ 个顶点、至少有一条边且不含七顶点完全子图的有限简单图中，区间边着色可达到的最大跨度。证明下式。\n\n$$M_6(3g)=5g-3$$\n\n对每个这样的阶数给出达到该跨度的着色，并证明所有满足条件的图及其着色都服从该上界。",
+          "title": "团数至多为六时，三的奇数倍阶图区间边着色的最大跨度",
+          "value": "该公式确定了团数至多为六且阶数为三的奇数倍时，区间边着色能够达到的最大跨度。达到上界的着色说明该团限制下的上界在这些阶数上都是尖锐的。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yu-Chia Lin"
+        ],
+        "locator": "Section Eleven, Concluding perspective, printed page 31, final sentence, second clause. The branch concerns clique number at most six at odd multiples of three.",
+        "path": "README.md",
+        "prior_credit": "Lin gave the upper bound at all multiples of three and proved attainment at the even multiples covered by Theorem Ten point Two. The order-three instance follows from a path with two edges. Trureturing gave a uniform attaining construction and a Lean proof of the exact maximum at all positive multiples of three.",
+        "revision": "8ae2088baf2374eff25ca6719a8f5a38cecbc825",
+        "sha256": "53bb3c3c9a51841e91fccb3226bac712dbd82569e0efa4ac0a2e51c23e7b6f0c"
+      },
+      "state": "preparing",
+      "target_digest": "6372cc819b5ab768e0f55c5228848ab28491926ce2179161f0e61ea8113df6c9"
+    }
+  }
 }
